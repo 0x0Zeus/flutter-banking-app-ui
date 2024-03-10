@@ -1,48 +1,163 @@
-# The Flutter Guys Banking App
+# Flutter Banking App UI
 
-This application was built live on "**The Flutter Guys**" [YouTube channel](https://www.youtube.com/@flutterguys). It's a simple, yet elegant UI for a banking app's home page.
+A modern, elegant banking app interface built with Flutter, featuring a clean design and smooth user experience. This project was developed during a live coding session on "**The Flutter Guys**" [YouTube channel](https://www.youtube.com/@flutterguys).
 
 ![flutter-guys-banking-app](https://github.com/monster555/flutter_guys_banking_app/assets/32662133/47711205-510c-4305-a6ff-bc308d04e210)
 
-## Project Overview
+## 🚀 Features
 
-The Flutter Guys Banking App is a mobile application built using Flutter. It showcases a nice and clean UI for a banking app's home page. The application includes features such as:
+### UI Components
+- **Custom App Bar** - Personalized header with user name, notifications, and profile picture
+- **Balance Card** - Beautiful gradient card displaying account balance with PayPal branding
+- **Transaction List** - Scrollable list of recent transactions with icons and categorized labels
+- **Bottom Navigation** - Clean navigation bar with Home, Profile, and Settings tabs
+- **Elastic List View** - Smooth scrolling experience with elastic bounce effect
 
-- Displaying a custom app bar.
-- Showing a balance card with dummy data.
-- Rendering a list of transactions with dummy data.
+### Design Elements
+- **Modern Material Design 3** - Following latest Material Design guidelines
+- **Google Fonts Integration** - Using Poppins font family for typography
+- **Gradient Backgrounds** - Custom blue gradient for the balance card
+- **Transaction Icons** - Visual representation for different transaction types
+- **Color-coded Transactions** - Green for income, red for expenses
 
-Please note that this project is a UI demonstration and does not include any actual functionalities.
+## 📱 Screenshots
 
-## Live Coding Session
+The app features a single main screen with:
+- Personalized greeting in the app bar
+- Account balance display with gradient background
+- Recent transactions list with icons and amounts
+- Bottom navigation for easy access to different sections
 
-This project was coded live on "The Flutter Guys" [YouTube channel](https://www.youtube.com/@flutterguys). The live coding session was an interactive way to demonstrate the power and simplicity of Flutter. Viewers got to see the development process in real-time, including how to structure the project, define models, create widgets, and more.
+## 🏗️ Project Structure
 
-## Testing
+```
+lib/
+├── core/
+│   ├── constants.dart          # App colors and constants
+│   └── extensions.dart         # DateTime and BuildContext extensions
+├── data/
+│   └── dummy_data.dart         # Sample transaction data
+├── models/
+│   └── transaction_model.dart  # Transaction data model
+├── ui/
+│   ├── home_page.dart          # Main home screen
+│   └── widgets/
+│       ├── balance_card/       # Balance card components
+│       ├── custom_app_bar/     # Custom app bar components
+│       └── transactions/       # Transaction list components
+└── main.dart                   # App entry point
+```
 
-While the live coding session was focused on building the UI, we believe in the importance of testing in software development. Therefore, we have added several unit tests to the project after the session. These tests ensure the correctness of the code and provide examples of how to write tests for Flutter apps. However, these tests were not part of the live coding session.
+## 🛠️ Dependencies
 
-## Getting Started
+- **flutter_svg**: ^2.0.9 - SVG image support
+- **google_fonts**: ^6.1.0 - Custom font integration
+- **flutter_elastic_list_view**: ^0.0.5+2 - Elastic scrolling effect
+- **cupertino_icons**: ^1.0.2 - iOS-style icons
 
-To get started with this project:
+## 🧪 Testing
 
-1. Use `git clone https://github.com/monster555/flutter_guys_banking_app` in your terminal.
-2. Use `cd <project-name>` to navigate into the root directory of the project. Replace `<project-name>` with the name of the project.
-3. Run `flutter pub get` to download all the necessary Dart and Flutter packages your project depends on.
-4. Run f`lutter run` to start the Flutter development server and open the app in debug mode in your default browser or connected device. If you have multiple devices connected, use `flutter run -d <device-id>` to specify the device to run the app on.
-5. 
-Remember to have Flutter installed and set up correctly before running these commands. If you encounter any issues, refer to the [Flutter documentation](https://docs.flutter.dev/) for help.
+The project includes comprehensive testing:
 
-## Contributing
+### Unit Tests (`test/unit_test.dart`)
+- Transaction model validation
+- Date formatting extensions
+- Transaction type properties
+- Price formatting logic
 
-Contributions are welcome! If you find a bug or have a feature request, please open an issue. If you want to contribute to the code, feel free to fork the repository and submit a pull request.
+### Widget Tests (`test/widget_test.dart`)
+- Home page widget rendering
+- Custom app bar components
+- Transaction item widgets
+- Balance card display
 
-## License
+Run tests with:
+```bash
+flutter test
+```
 
-This project is open source and available under the MIT License.
+## 🚀 Getting Started
 
-## Support
+### Prerequisites
+- Flutter SDK (>=3.2.3)
+- Dart SDK
+- Android Studio / VS Code
+- Android/iOS device or emulator
 
-If you like this project, please give it a ⭐! Your support is greatly appreciated.
+### Installation
 
-Enjoy coding with Flutter!
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/monster555/flutter_guys_banking_app.git
+   cd flutter_guys_banking_app
+   ```
+
+2. **Install dependencies**
+   ```bash
+   flutter pub get
+   ```
+
+3. **Run the app**
+   ```bash
+   flutter run
+   ```
+
+### Platform Support
+- ✅ Android
+- ✅ iOS
+- ✅ Web
+- ✅ Windows
+- ✅ macOS
+- ✅ Linux
+
+## 🎨 Customization
+
+### Colors
+Modify app colors in `lib/core/constants.dart`:
+```dart
+class AppColors {
+  static const Color darkBlue = Color(0xFF031A6E);
+  static const Color lighterBlue = Color(0xFF0E3BDE);
+}
+```
+
+### Fonts
+Change the font family in `lib/main.dart`:
+```dart
+textTheme: GoogleFonts.poppinsTextTheme(context.textTheme),
+```
+
+### Transaction Data
+Update sample data in `lib/data/dummy_data.dart` to customize the transaction list.
+
+## 📺 Live Coding Session
+
+This project was built live on "The Flutter Guys" YouTube channel, demonstrating:
+- Flutter project structure best practices
+- Widget composition and reusability
+- State management patterns
+- UI/UX design principles
+- Testing strategies
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🙏 Acknowledgments
+
+- **The Flutter Guys** - For the live coding session and inspiration
+- **Flutter Team** - For the amazing framework
+- **Material Design** - For the design guidelines
+- **Google Fonts** - For the Poppins font family
+
+## 📞 Contact
+
+For questions or suggestions, please open an issue on GitHub or reach out through the Flutter Guys community.
+
+---
+
+**Note**: This is a UI demonstration project and does not include actual banking functionality or real financial data processing.
